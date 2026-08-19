@@ -1,3 +1,5 @@
+
+
 # Twitter DM Video Downloader
 
 
@@ -11,7 +13,7 @@ Save those 💎s with the click of a button! Adds a function Twitter should have
 4. Toggle on `Developer Mode` in the top right.
 5. Click `Load Unpacked` in the top left.
 6. Find the `TwitterDMDownloader` folder and double click it.
-7. Refresh any twitter pages.
+7. Refresh any x.com pages.
 <br>
 
 ![](https://github.com/Chungmire/Twitter-DM-Video-Downloader-Extension/blob/main/download.gif)
